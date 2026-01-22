@@ -1,0 +1,17 @@
+inlinux (0.1.2) noble; urgency=medium
+
+  * Updated repository URLs and added copyright file.
+
+ -- Emmanuel <ivziox@gmail.com>  Thu, 22 Jan 2026 05:09:38 -0400
+
+inlinux (0.1.1) noble; urgency=medium
+
+  * Fixing PPA upload issue e ignorando carpeta build.
+
+ -- Emmanuel <ivziox@gmail.com>  Thu, 22 Jan 2026 04:51:21 -0400
+
+inlinux (0.1.0) noble; urgency=medium
+
+  * Initial release to Launchpad PPA.
+
+ -- Emmanuel <ivziox@gmail.com>  Thu, 22 Jan 2026 12:00:00 -0400
