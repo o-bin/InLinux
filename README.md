@@ -9,7 +9,7 @@ To build this project you need:
 * C++ Compiler compatible with C++17 (G++ or Clang)
 * Qt 6 (Components: Core, Gui, Widgets, Multimedia, MultimediaWidgets)
 
-## you can also install InLinux using the following method:
+## you can install InLinux using the following method:
 
 ```
 sudo add-apt-repository ppa:ivziox/ppa
