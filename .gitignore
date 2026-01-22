@@ -9,6 +9,8 @@
 *.so.*
 *.dll
 *.dylib
+*.d
+*.o.d
 
 # Qt-es
 object_script.*.Release
@@ -32,6 +34,11 @@ Makefile*
 *.qm
 *.prl
 
+# Custom/Project specific
+build/
+InLinux
+docs/.docs_hidden/
+
 # Qt unit tests
 target_wrapper.*
 
@@ -44,9 +51,14 @@ target_wrapper.*
 
 # QtCreator CMake
 CMakeLists.txt.user*
-
-# QtCreator 4.8< compilation database
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+cmake_install.cmake
+install_manifest.txt
 compile_commands.json
+ctest_testfile.cmake
 
 # QtCreator local machine specific files for imported projects
 *creator.user*
