@@ -34,7 +34,8 @@ jobs:
       run: |
         wget https://github.com/linuxdeploy/linuxdeploy/releases/download/continuous/linuxdeploy-x86_64.AppImage
         wget https://github.com/linuxdeploy/linuxdeploy-plugin-qt/releases/download/continuous/linuxdeploy-plugin-qt-x86_64.AppImage
-        chmod +x linuxdeploy*.AppImage
+        wget https://raw.githubusercontent.com/linuxdeploy/linuxdeploy-plugin-gstreamer/master/linuxdeploy-plugin-gstreamer.sh
+        chmod +x linuxdeploy*.AppImage linuxdeploy-plugin-gstreamer.sh
 
     - name: Package AppImage
       run: |
@@ -51,6 +52,7 @@ jobs:
         ./linuxdeploy-x86_64.AppImage \
           --appdir build/AppDir \
           --plugin qt \
+          --plugin gstreamer \
           --output appimage \
           --icon-file assets/InLinux.svg \
           --desktop-file assets/InLinux.desktop
