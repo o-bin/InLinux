@@ -1,6 +1,6 @@
 # InLinux
 
-A community-driven non-linear video editor for Linux. Designed to be lightweight, efficient, and powerful.
+A video editor 100% open source for Linux. Designed to be lightweight, efficient, and powerful.
 
 ## Requirements
 
