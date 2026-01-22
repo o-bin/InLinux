@@ -21,7 +21,7 @@ sudo apt install inlinux
 InLinux
 ```
 
-## if you want to compile from source follow the instructions below:
+### if you want to compile from source follow the instructions below:
 
 ### Install dependencies (Ubuntu/Debian)
 
