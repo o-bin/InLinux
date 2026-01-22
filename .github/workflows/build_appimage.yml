@@ -55,9 +55,7 @@ jobs:
           --icon-file assets/InLinux.svg \
           --desktop-file assets/InLinux.desktop
 
-    - name: Rename AppImage
-      run: |
-        mv InLinux*.AppImage InLinux-x86_64.AppImage
+
 
     - name: Create Release
       uses: softprops/action-gh-release@v1
