@@ -51,3 +51,6 @@ target_link_libraries(InLinux PRIVATE
 if(WIN32)
     set_target_properties(InLinux PROPERTIES LINK_FLAGS "/SUBSYSTEM:CONSOLE")
 endif()
+
+# Install rules (Critical for AppImage/Packaging)
+install(TARGETS InLinux DESTINATION bin)
