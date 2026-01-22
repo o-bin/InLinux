@@ -1,0 +1,5 @@
+/home/emmanuel/Desktop/InLinux/build/CMakeFiles/InLinux.dir
+/home/emmanuel/Desktop/InLinux/build/CMakeFiles/edit_cache.dir
+/home/emmanuel/Desktop/InLinux/build/CMakeFiles/rebuild_cache.dir
+/home/emmanuel/Desktop/InLinux/build/CMakeFiles/InLinux_autogen_timestamp_deps.dir
+/home/emmanuel/Desktop/InLinux/build/CMakeFiles/InLinux_autogen.dir
