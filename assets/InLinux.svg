@@ -1,0 +1,15 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Minimalist Camera Body -->
+  <rect x="64" y="128" width="384" height="288" rx="40" fill="#212121"/>
+  <rect x="192" y="80" width="128" height="48" rx="12" fill="#212121"/>
+  
+  <!-- Lens / Shutter Area -->
+  <circle cx="256" cy="272" r="100" fill="#383838"/>
+  <circle cx="256" cy="272" r="80" fill="#E0E0E0"/>
+  
+  <!-- Play Button (Center) -->
+  <path d="M296 272L232 312V232L296 272Z" fill="#212121"/>
+  
+  <!-- Subtle sheen/reflection for "pro" look -->
+  <circle cx="286" cy="242" r="12" fill="white" fill-opacity="0.3"/>
+</svg>

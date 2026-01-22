@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=InLinux
+Comment=Community-driven non-linear video editor
+Exec=InLinux
+Icon=InLinux
+Categories=AudioVideo;Video;AudioVideoEditing;
+Terminal=false
