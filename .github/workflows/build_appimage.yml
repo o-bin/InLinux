@@ -29,42 +29,14 @@ jobs:
         cd build
         cmake .. -DCMAKE_INSTALL_PREFIX=/usr
         make -j$(nproc)
-        make install DESTDIR=AppDir
-
-    - name: Setup AppImage Tools
-      run: |
-        wget https://github.com/linuxdeploy/linuxdeploy/releases/download/continuous/linuxdeploy-x86_64.AppImage
-        wget https://github.com/linuxdeploy/linuxdeploy-plugin-qt/releases/download/continuous/linuxdeploy-plugin-qt-x86_64.AppImage
-        wget https://raw.githubusercontent.com/linuxdeploy/linuxdeploy-plugin-gstreamer/master/linuxdeploy-plugin-gstreamer.sh
-        chmod +x linuxdeploy*.AppImage linuxdeploy-plugin-gstreamer.sh
-
-    - name: Package AppImage
-      run: |
-        export QMAKE=/usr/lib/qt6/bin/qmake
-        
-        mkdir -p build/AppDir/usr/bin
-        mkdir -p build/AppDir/usr/share/applications
-        mkdir -p build/AppDir/usr/share/icons/hicolor/scalable/apps
-        
-        cp build/InLinux build/AppDir/usr/bin/
-        cp assets/InLinux.desktop build/AppDir/usr/share/applications/
-        cp assets/InLinux.svg build/AppDir/usr/share/icons/hicolor/scalable/apps/InLinux.svg
-
-        ./linuxdeploy-x86_64.AppImage \
-          --appdir build/AppDir \
-          --plugin qt \
-          --plugin gstreamer \
-          --output appimage \
-          --icon-file assets/InLinux.svg \
-          --desktop-file assets/InLinux.desktop
-
-
+        # Generate DEB package
+        cpack -G DEB
 
     - name: Create Release
       uses: softprops/action-gh-release@v1
       if: startsWith(github.ref, 'refs/tags/')
       with:
-        files: InLinux-x86_64.AppImage
+        files: build/*.deb
         draft: false
         prerelease: false
       env:
