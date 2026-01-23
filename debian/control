@@ -1,0 +1,18 @@
+Source: inlinux
+Section: video
+Priority: optional
+Maintainer: Emmanuel <ivziox@gmail.com>
+Build-Depends: debhelper-compat (= 13), cmake, qt6-base-dev, qt6-multimedia-dev, libqt6multimediawidgets6, libqt6svg6-dev
+Standards-Version: 4.6.2
+Homepage: https://github.com/lxz-bin/InLinux
+Vcs-Browser: https://github.com/lxz-bin/InLinux
+Vcs-Git: https://github.com/lxz-bin/InLinux.git
+
+Package: inlinux
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, gstreamer1.0-libav, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly
+Description: Open Source Video Editor
+ InLinux is a lightweight, non-linear video editor designed for Linux.
+ It focuses on simplicity and efficiency, providing a "mobile-like" 
+ experience on the desktop. Features include smart timeline gaps,
+ crop overlay, and fast export.

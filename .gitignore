@@ -38,7 +38,7 @@ Makefile*
 build/
 InLinux
 docs/.docs_hidden/
-debian/
+
 
 # Qt unit tests
 target_wrapper.*
