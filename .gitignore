@@ -39,6 +39,7 @@ build/
 InLinux
 docs/.docs_hidden/
 debian/
+.github/
 
 
 # Qt unit tests
